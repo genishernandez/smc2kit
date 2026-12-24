@@ -84,7 +84,7 @@ These were found through actual testing: they compile without errors but don't w
 
 ```
 smc2kit.py           The tool itself
-使用说明.md          Full usage guide
+Instructions.md          Full usage guide
 SKILL.md             Skill description for AI assistants (optional)
 ```
 
